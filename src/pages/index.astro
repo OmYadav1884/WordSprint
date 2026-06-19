@@ -1,8 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro'
 import WordCountInput from '../components/WordCountInput'
+import Weeklystats from '../components/Weeklystats'
 ---
 
 <BaseLayout title="WordSprint — Track Your Daily Writing">
   <WordCountInput client:visible />
+  <Weeklystats client:visible />
 </BaseLayout>

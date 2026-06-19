@@ -1,0 +1,81 @@
+.container {
+  padding: 1.25rem 0;
+  width: 100%;
+  max-width: 900px;
+  color: #e2e8f0;
+}
+
+.title {
+  font-size: 1.25rem;
+  color: inherit;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.chart {
+  position: relative;
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.6rem 0;
+}
+
+.label {
+  width: 140px;
+  text-align: right;
+  padding-right: 1rem;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.vline {
+  width: 4px;
+  background: #ffffff;
+  height: 100%;
+  border-radius: 2px;
+}
+
+.barContainer {
+  flex: 1;
+  padding-left: 1rem;
+}
+
+.barFill {
+  height: 48px;
+  background: #e7c67a; /* warm gold */
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 1rem;
+  color: #fff;
+  font-weight: 700;
+  box-sizing: border-box;
+}
+
+.emptyBox {
+  height: 32px;
+  width: 32px;
+  background: #e7c67a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  color: #111827;
+  font-weight: 700;
+}
+
+.value {
+  padding: 6px 12px;
+  color: #fff;
+  font-weight: 800;
+}
+
+@media (max-width: 640px) {
+  .label { width: 100px; font-size: 0.9rem; }
+  .barFill { height: 40px; }
+}
