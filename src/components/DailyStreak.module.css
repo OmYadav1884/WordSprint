@@ -1,0 +1,32 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  color: #e2e8f0;
+}
+
+.star {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.count {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #e7c67a; /* gold accent */
+}
