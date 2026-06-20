@@ -14,6 +14,7 @@ Run `git status --short`. If there are any uncommitted changes or untracked file
 
 ### 2. Generate a branch name
 
+
 If the working tree is clean, derive a branch name from the feature description or plan title:
 - Format: `cp/feat/<slug>` — lowercase, hyphen-separated, max ~5 words (e.g. `cp/feat/weekly-stats-chart`)
 - Run `git branch --list` to confirm the name is not already taken. If it is, append a short numeric disambiguator (e.g. `cp/feat/weekly-stats-chart-2`)
